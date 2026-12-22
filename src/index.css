@@ -129,3 +129,41 @@
     @apply font-sans;
     }
 }
+
+/* ---------- Game gradients: one green family, five hues ---------- */
+@layer components {
+  .grad-emerald { background-image: linear-gradient(125deg, #0b4a31, #23805a); }
+  .grad-teal    { background-image: linear-gradient(125deg, #0a4a42, #1a7a66); }
+  .grad-moss    { background-image: linear-gradient(125deg, #34501a, #587728); }
+  .grad-forest  { background-image: linear-gradient(125deg, #173b2c, #2d774e); }
+  .grad-olive   { background-image: linear-gradient(125deg, #4a5316, #6d7422); }
+
+  .grad-stage {
+    background-color: #0b1a13;
+    background-image:
+      radial-gradient(900px 620px at 0% 0%, rgb(35 128 90 / 38%), transparent 70%),
+      radial-gradient(800px 620px at 100% 15%, rgb(26 122 102 / 28%), transparent 70%),
+      radial-gradient(1000px 640px at 60% 110%, rgb(105 137 45 / 24%), transparent 70%);
+    background-attachment: fixed;
+  }
+  .grad-paper {
+    background-color: #f1f4ea;
+    background-image:
+      radial-gradient(800px 560px at 0% 0%, rgb(120 190 150 / 34%), transparent 70%),
+      radial-gradient(800px 560px at 100% 100%, rgb(180 200 110 / 30%), transparent 70%);
+    background-attachment: fixed;
+  }
+  .grad-btn {
+    background-image: linear-gradient(100deg, #14633f, #1c7a5e);
+    transition: filter 0.2s, transform 0.2s;
+  }
+  .grad-btn:hover { filter: brightness(1.12); }
+  .grad-btn:disabled { background-image: none; }
+  .grad-btn-bright {
+    background-image: linear-gradient(100deg, #c9e88a, #7fdcaa);
+    color: #0b2418;
+    transition: filter 0.2s, transform 0.2s;
+  }
+  .grad-btn-bright:hover { filter: brightness(1.08); }
+  .grad-progress { background-image: linear-gradient(90deg, #7fdcaa, #c9e88a); }
+}

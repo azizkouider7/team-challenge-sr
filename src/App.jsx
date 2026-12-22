@@ -8,6 +8,7 @@ import { BrowserRouter, Routes, Route ,useNavigate } from "react-router-dom";
 import GamePage from "./GamePage.jsx";
 import  Homm from "./Homm.jsx";
 import GameControl from "./GameControl.jsx";
+import RoundControl from "./RoundControl.jsx";
 function GamePageRoute() {
   const navigate = useNavigate();
 
@@ -24,7 +25,8 @@ function App() {
         <BrowserRouter>
       <Routes>
         <Route path="/" element={ <Homm />}/>
-        <Route path="/game-control" element={<GameControl onExit={() => setCurrentPage("setup")} />} />
+        <Route path="/game-control" element={<RoundControl />} />
+        <Route path="/game-control-old" element={<GameControl onExit={() => setCurrentPage("setup")} />} />
  <Route
   path="/game"
   element={<GamePageRoute />}

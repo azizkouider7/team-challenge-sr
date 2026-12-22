@@ -179,9 +179,9 @@ const handleBack = () => {
       : "";
 
   return (
-    <div className="min-h-screen bg-[#F4F3ED] text-neutral-800">
+    <div className="min-h-screen grad-paper text-neutral-800">
       {/* Header */}
-      <header className="sticky top-0 z-10 border-b border-neutral-200/80 bg-[#F4F3ED]/90 backdrop-blur">
+      <header className="sticky top-0 z-10 border-b border-neutral-200/80 bg-[#f1f4ea]/85 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
           <div className="flex min-w-0 items-center gap-3">
             <Button
@@ -227,7 +227,7 @@ const handleBack = () => {
                   placeholder="Team name"
                   aria-label="Team name"
                   aria-invalid={!!teamError}
-                  className="border-neutral-300 bg-white focus-visible:ring-[#687E61]"
+                  className="rounded-lg border-neutral-300 bg-white px-3 focus-visible:ring-[#1f7550]"
                 />
                 <AddButton label="Add team" />
               </div>
@@ -259,7 +259,7 @@ const handleBack = () => {
                               if (e.key === "Escape") setEditingTeam(null);
                             }}
                             aria-label="Edit team name"
-                            className="border-neutral-300 focus-visible:ring-[#687E61]"
+                            className="rounded-lg border-neutral-300 px-3 focus-visible:ring-[#1f7550]"
                           />
                           <IconBtn label="Save team" onClick={saveTeamEdit} tone="primary">
                             <Check className="h-4 w-4" />
@@ -273,7 +273,7 @@ const handleBack = () => {
                     ) : (
                       <div className="flex items-center justify-between gap-3">
                         <div className="flex min-w-0 items-center gap-3">
-                          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#687E61]/10 text-sm font-semibold text-[#687E61]">
+                          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#1f7550]/10 text-sm font-semibold text-[#1f7550]">
                             {team.name.charAt(0).toUpperCase()}
                           </span>
                           <span className="truncate font-medium text-neutral-900">
@@ -321,7 +321,7 @@ const handleBack = () => {
                   placeholder="Subject name"
                   aria-label="Subject name"
                   aria-invalid={!!subjError}
-                  className="border-neutral-300 bg-white focus-visible:ring-[#687E61]"
+                  className="rounded-lg border-neutral-300 bg-white px-3 focus-visible:ring-[#1f7550]"
                 />
                 <div className="flex gap-2">
                   <Input
@@ -336,7 +336,7 @@ const handleBack = () => {
                     }}
                     placeholder="Points"
                     aria-label="Point value"
-                    className="w-full border-neutral-300 bg-white focus-visible:ring-[#687E61] sm:w-24"
+                    className="w-full rounded-lg border-neutral-300 bg-white px-3 focus-visible:ring-[#1f7550] sm:w-24"
                   />
                   <AddButton label="Add subject" />
                 </div>
@@ -366,7 +366,7 @@ const handleBack = () => {
                             }
                             onKeyDown={(e) => e.key === "Escape" && setEditingSubj(null)}
                             aria-label="Edit subject name"
-                            className="border-neutral-300 focus-visible:ring-[#687E61]"
+                            className="rounded-lg border-neutral-300 px-3 focus-visible:ring-[#1f7550]"
                           />
                           <div className="flex gap-2">
                             <Input
@@ -382,7 +382,7 @@ const handleBack = () => {
                                 if (e.key === "Escape") setEditingSubj(null);
                               }}
                               aria-label="Edit point value"
-                              className="w-full border-neutral-300 focus-visible:ring-[#687E61] sm:w-24"
+                              className="w-full rounded-lg border-neutral-300 px-3 focus-visible:ring-[#1f7550] sm:w-24"
                             />
                             <IconBtn label="Save subject" onClick={saveSubjectEdit} tone="primary">
                               <Check className="h-4 w-4" />
@@ -398,7 +398,7 @@ const handleBack = () => {
                       <div className="flex items-center justify-between gap-3">
                         <div className="flex min-w-0 items-center gap-3">
                           <span className="truncate font-medium text-neutral-900">{s.name}</span>
-                          <Badge className="shrink-0 gap-1 border-0 bg-[#687E61]/10 font-medium text-[#55674f] hover:bg-[#687E61]/10">
+                          <Badge className="shrink-0 gap-1 border-0 bg-[#1f7550]/10 font-medium text-[#17603f] hover:bg-[#1f7550]/10">
                             <Star className="h-3 w-3" />
                             {s.points} pts
                           </Badge>
@@ -449,7 +449,7 @@ const handleBack = () => {
                 variant="outline"
                 onClick={handleSave}
                 disabled={!isDirty}
-                className="border-[#687E61] bg-white text-[#55674f] hover:bg-[#687E61]/10 hover:text-[#55674f]"
+                className="border-[#1f7550] bg-white text-[#17603f] hover:bg-[#1f7550]/10 hover:text-[#17603f]"
               >
                 <Save className="mr-2 h-4 w-4" />
                 Save Setup
@@ -457,7 +457,7 @@ const handleBack = () => {
               <Button
                 onClick={handleStart}
                 disabled={!canStart}
-                className="bg-[#687E61] text-white hover:bg-[#5a6e54] disabled:bg-neutral-300 disabled:text-neutral-500"
+                className="grad-btn text-white disabled:bg-neutral-300 disabled:text-neutral-500"
               >
                 <Play className="mr-2 h-4 w-4" />
                 Start Competition
@@ -477,7 +477,7 @@ function Section({ icon, title, count, description, children }) {
     <section className="rounded-2xl border border-neutral-200 bg-white/70 p-4 shadow-sm sm:p-6">
       <div className="mb-4 flex items-center justify-between gap-3">
         <div className="flex items-center gap-2.5">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#687E61] text-white">
+          <span className="flex h-8 w-8 items-center justify-center rounded-lg grad-emerald text-white">
             {icon}
           </span>
           <div>
@@ -496,7 +496,7 @@ function Section({ icon, title, count, description, children }) {
 
 function AddButton({ label }) {
   return (
-    <Button type="submit" className="shrink-0 bg-[#687E61] text-white hover:bg-[#5a6e54]">
+    <Button type="submit" className="shrink-0 grad-btn text-white">
       <Plus className="mr-1 h-4 w-4" />
       <span className="sr-only sm:not-sr-only">{label.split(" ")[0]}</span>
     </Button>
@@ -505,7 +505,7 @@ function AddButton({ label }) {
 
 function IconBtn({ label, onClick, tone, children }) {
   const tones = {
-    primary: "bg-[#687E61] text-white hover:bg-[#5a6e54] hover:text-white",
+    primary: "grad-btn text-white hover:text-white",
     danger: "text-neutral-500 hover:bg-red-50 hover:text-red-600",
     default: "text-neutral-500 hover:bg-neutral-100 hover:text-neutral-800",
   };
@@ -546,10 +546,10 @@ function Stat({ label, value, accent }) {
   return (
     <div
       className={`rounded-xl border p-3 sm:p-4 ${
-        accent ? "border-[#687E61] bg-[#687E61] text-white" : "border-neutral-200 bg-[#F4F3ED]"
+        accent ? "border-transparent grad-emerald text-white" : "border-neutral-200 bg-[#F4F3ED]"
       }`}
     >
-      <dt className={`text-xs sm:text-sm ${accent ? "text-white/80" : "text-neutral-500"}`}>
+      <dt className={`text-xs sm:text-sm ${accent ? "text-white/90" : "text-neutral-500"}`}>
         {label}
       </dt>
       <dd className="mt-1 text-2xl font-semibold tabular-nums sm:text-3xl">{value}</dd>
